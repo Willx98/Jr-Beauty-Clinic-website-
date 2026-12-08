@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment | JR Beauty Clinic – Central Flacq</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="JR Beauty Clinic Logo">
+        <div>JR <span>Beauty Clinic</span></div>
+      </a>
+      <button class="mobile-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="dropdown">
+          <a href="#">Treatments ▾</a>
+          <div class="dropdown-menu">
+            <a href="laser-tattoo-removal.html">Laser Tattoo Removal</a>
+            <a href="acne-treatment.html">Acne Treatment</a>
+            <a href="psoriasis.html">Psoriasis</a>
+            <a href="acne-scars-laser.html">Acne Scars Laser Treatment</a>
+            <a href="skin-whitening.html">Skin Whitening</a>
+            <a href="advanced-laser-hair-removal.html">Advanced Laser Hair Removal</a>
+            <a href="hyperpigmentation.html">Hyperpigmentation Treatment</a>
+          </div>
+        </li>
+        <li><a href="booking.html" class="btn-nav active">Book Appointment</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <h1>Book Your Appointment</h1>
+    <div class="banner-location">
+      <span>1st Floor, Retail Park, Boulet Rouge, Central Flacq</span>
+      <a href="https://www.google.com/maps/search/?api=1&query=JR+Beauty+Clinic+Retail+Park+Boulet+Rouge+Central+Flacq+Mauritius" target="_blank" rel="noopener">View on Google Maps ↗</a>
+    </div>
+    <p>Choose your treatment, preferred date, and time slot below to request your session directly.</p>
+  </section>
+
+  <section class="section">
+    <div class="booking-wrapper">
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp Number *</label>
+            <input type="tel" id="phone" placeholder="+230 5XXX XXXX" required>
+          </div>
+          <div class="form-group">
+            <label for="treatment">Select Treatment *</label>
+            <select id="treatment" required>
+              <option value="">-- Choose a Treatment --</option>
+              <option value="Laser Tattoo Removal">Laser Tattoo Removal</option>
+              <option value="Acne Treatment">Acne Treatment</option>
+              <option value="Psoriasis">Psoriasis</option>
+              <option value="Acne Scars Laser Treatment">Acne Scars Laser Treatment</option>
+              <option value="Skin Whitening">Skin Whitening</option>
+              <option value="Advanced Laser Hair Removal">Advanced Laser Hair Removal</option>
+              <option value="Hyperpigmentation Treatment">Hyperpigmentation Treatment</option>
+              <option value="General Skin Consultation">General Skin Consultation</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Preferred Date *</label>
+            <input type="date" id="date" required>
+          </div>
+          <div class="form-group">
+            <label for="time">Preferred Time Slot *</label>
+            <select id="time" required>
+              <option value="Morning (09:00 - 12:00)">Morning (09:00 – 12:00)</option>
+              <option value="Afternoon (12:00 - 15:00)">Afternoon (12:00 – 15:00)</option>
+              <option value="Late Afternoon (15:00 - 17:30)">Late Afternoon (15:00 – 17:30)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Additional Notes (Optional)</label>
+          <textarea id="notes" rows="3" placeholder="Share any skin concerns, treatment area, or questions..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width: 100%;">Confirm Appointment Request</button>
+      </form>
+
+      <div id="bookingConfirmation" style="display:none; margin-top:1.5rem; padding:1.2rem; background:var(--bg-soft); border-left:4px solid var(--green-primary); border-radius:4px;"></div>
+      <div style="text-align:center; margin-top:1rem;">
+        <a id="whatsappRedirect" href="#" target="_blank" class="btn-outline" style="display:none;">Send Booking via WhatsApp →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>JR Beauty Clinic</h4>
+        <p>Clinical dermatology, laser aesthetics, and organic skincare at Retail Park, Boulet Rouge, Central Flacq.</p>
+      </div>
+      <div>
+        <h4>Treatments</h4>
+        <ul>
+          <li><a href="laser-tattoo-removal.html">Laser Tattoo Removal</a></li>
+          <li><a href="acne-treatment.html">Acne Treatment</a></li>
+          <li><a href="psoriasis.html">Psoriasis</a></li>
+          <li><a href="acne-scars-laser.html">Acne Scars Laser Treatment</a></li>
+          <li><a href="skin-whitening.html">Skin Whitening</a></li>
+          <li><a href="advanced-laser-hair-removal.html">Advanced Laser Hair Removal</a></li>
+          <li><a href="hyperpigmentation.html">Hyperpigmentation Treatment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="booking.html">Book an Appointment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact &amp; Hours</h4>
+        <ul>
+          <li>1st Floor, Retail Park, Boulet Rouge, Central Flacq</li>
+          <li>Mon – Sat: 9:00 AM – 5:30 PM</li>
+          <li>Tel: +230 5927 7608</li>
+          <li>Tel: 5503 0240 / 5917 9362</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 JR Beauty Clinic. Central Flacq, Mauritius. All rights reserved.<br>
+      <span style="display: inline-block; margin-top: 0.4rem; font-size: 0.8rem; opacity: 0.8;">
+        Designed &amp; developed by William Lamy
+      </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
